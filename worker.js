@@ -29,10 +29,13 @@ const PROFILE = `
 
 # 資格
 - 生成AIパスポート 合格（2026年10月期）。
+- 普通自動車第一種運転免許（AT限定）。
+- JUIDAドローン講習 修了（操縦技能・安全運航管理、2026年9月）。
 
 # リンク
 - GitHub: https://github.com/TK-tqkoyakik
 - mefx-s3のリポジトリ: https://github.com/TK-tqkoyakik/mefx-s3-multi-effecter
+
 - light-shelf-aiのリポジトリ: https://github.com/TK-tqkoyakik/light-shelf-ai
 - ホームページ: https://tk-tqkoyakik.github.io
 `;
@@ -92,7 +95,7 @@ const FALLBACK_TOPICS = [
   { keys: ["mefx"], heading: "mefx-s3" },
   { keys: ["light-shelf", "マルチエージェント"], heading: "light-shelf-ai" },
   { keys: ["runcat", "codexの使用"], heading: "RunCat365-Codex" },
-  { keys: ["資格", "パスポート"], heading: "資格", exact: true },
+  { keys: ["資格", "パスポート", "免許", "ドローン"], heading: "資格", exact: true },
   { keys: ["学習アプリ", "勉強アプリ"], heading: "資格学習アプリ" },
   { keys: ["技術", "スキル", "言語", "kubernetes"], heading: "髙橋一哉について" },
 ];
